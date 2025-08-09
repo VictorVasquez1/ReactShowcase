@@ -1,0 +1,8 @@
+.main-view-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  max-width: 1100px; /* evita que se estiren demasiado */
+  margin: 0 auto; /* centra todo el grid */
+  gap: 20px;
+  padding: 20px;
+}
